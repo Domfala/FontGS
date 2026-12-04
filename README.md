@@ -8,7 +8,9 @@ Official implementation of FontGS, a few-shot Chinese font generation framework 
 
 Inspired by Gaussian Splatting, FontGS constrains anisotropic Gaussian primitives to a normalized two-dimensional glyph plane to represent local stroke geometry and provide auxiliary supervision through differentiable rendering.
 
-![Motivation](assets/motivation.png)
+<p align="center">
+  <img src="assets/motivation.png" width="85%" alt="Motivation">
+</p>
 
 ## Overview
 
@@ -26,7 +28,9 @@ The framework consists of three main components:
 
 Examples of Japanese and Korean character generation using Chinese fonts as style references.
 
-![Cross-Lingual Generation](assets/cross_lingual_results.png)
+<p align="center">
+  <img src="assets/cross_lingual_results.png" width="60%" alt="Cross-Lingual Generation">
+</p>
 
 ## TODO
 
